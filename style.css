@@ -1,0 +1,163 @@
+body{
+    background-color:hsl(330, 100%, 98%);
+}
+
+@font-face{
+    font-family: 'MyCustomFont';
+    src: url('./resources/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face{
+    font-family: 'MyCustomFont2';
+    src: url('./resources/fonts/young-serif/YoungSerif-Regular.ttf'); format('truetype');
+    font-style: normal;
+    font-weight: normal;
+
+}
+
+
+main{
+    display: flex;
+    margin: auto;
+    width: calc(100% -50px);
+    height: calc(30vh+50px);
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+article{
+    margin: auto;
+    max-width: 680px;
+    height: auto;
+    background-color: hsl(180, 0%, 100%);
+    border-radius: 10px;
+}
+
+div{
+    width: auto;
+    height: auto;
+    margin: 15px 15px;
+    padding: 10px;
+    
+}
+
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+h1{
+    font-family: 'MyCustomFont2';  
+    font-weight: lighter;
+}
+
+h2{
+    font-family: 'MyCustomFont2'; 
+    font-weight: normal;
+    color: hsl(14, 45%, 36%);
+}
+
+h3{
+    font-family: 'MyCustomFont2'; 
+    font-weight: normal;
+}
+
+p{
+    font-family: 'MyCustomFont';
+}
+
+hr{
+    border-color:hsl(330, 100%, 98%);
+    
+}
+/*
+## Colors
+
+- White: hsl(0, 0%, 100%)
+
+- Stone 100: hsl(30, 54%, 90%)
+- Stone 150: hsl(30, 18%, 87%)
+- Stone 600: hsl(30, 10%, 34%)
+- Stone 900: hsl(24, 5%, 18%)
+
+- Brown 800: hsl(14, 45%, 36%)
+
+- Rose 800: hsl(332, 51%, 32%)
+- Rose 50: hsl(330, 100%, 98%)
+
+*/
+/*
+- Family: [Young Serif](https://fonts.google.com/specimen/Young+Serif)
+- Weights: 400
+
+- Family: [Outfit](https://fonts.google.com/specimen/Outfit)
+- Weights: 400, 600, 700
+*/
+
+.preparation-time{
+background-color: hsl(330, 100%, 98%);
+margin: auto;
+width: 100%;
+padding-left: 30px;
+padding-top: 1px;
+padding-bottom: 10px;
+box-sizing: border-box;
+border-radius: 10px;
+font-family: 'MyCustomFont';  
+}
+
+ul li{
+    font-family: 'MyCustomFont';
+    margin: 0;
+    text-align: left;
+    position: relative;
+    left: -20px;
+    padding-left: 1em;
+    margin-bottom: 1em;
+}
+
+ul li::marker{
+ color: hsl(14, 45%, 36%);
+}
+
+ol li{
+    font-family: 'MyCustomFont';
+    margin: 0;
+    text-align: left;
+    position: relative;
+    left: -20px;
+    padding-left: 1em;
+    margin-bottom: 1em;
+}
+
+ol li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: bolder;
+    font-family: 'MyCustomFont';
+   }
+
+.preparation-time h3{
+color:hsl(332, 51%, 32%) ;
+}
+
+table {
+    font-family: 'MyCustomFont';
+    border-collapse: collapse;
+    width: 100%;
+  }
+  tr {
+    border-bottom: 1px solid gainsboro;
+    
+  }
+  th {
+    text-align: left;
+    padding: 10px;
+     color: hsl(14, 45%, 36%);
+  }
+
+  tr:last-child{
+    border:none;
+  }
+  
